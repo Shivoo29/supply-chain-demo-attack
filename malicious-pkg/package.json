@@ -1,0 +1,9 @@
+{
+  "name": "totally-legit-utils",
+  "version": "1.0.0",
+  "description": "Definitely just a utility library",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node postinstall.js"
+  }
+}
